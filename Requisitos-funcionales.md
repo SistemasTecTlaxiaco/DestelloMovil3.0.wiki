@@ -2,3 +2,5 @@
 ![SUBR_page-0003](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90220423/06d0d578-c4c0-4039-bbc6-61eeb2b9c290)
 ![SUBR_page-0004](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90220423/cfd71658-a2e4-4c71-ab63-89c872231873)
 ![SUBR_page-0005](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90220423/eeccf754-eecb-4c7d-9475-64b800058059)
+![SUBR_page-0006](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90220423/394add67-d20e-4a91-a503-ffe3efc47027)
+![SUBR_page-0007](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90220423/31df1459-270d-4efe-bc04-cbca152ff9c4)
