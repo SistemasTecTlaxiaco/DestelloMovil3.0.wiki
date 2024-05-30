@@ -13,4 +13,3 @@
 ![Practica 1_Mejora DRS (2)_page-0013](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/6cbd2d6f-b5ea-4774-b4e0-c0adbd98ebb6)
 ![Practica 1_Mejora DRS (2)_page-0014](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/fbdd2d67-06fd-4435-9e53-406ec58ab15b)
 ![Practica 1_Mejora DRS (2)_page-0015](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/cc1096de-f227-4e29-b521-5d09d9007a54)
-w
