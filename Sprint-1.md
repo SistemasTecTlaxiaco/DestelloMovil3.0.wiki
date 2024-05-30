@@ -1,1 +1,16 @@
-df
+![Practica 1_Mejora DRS (2)_page-0001](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/cb743e62-b0f1-47cb-a686-8184d45de295)
+![Practica 1_Mejora DRS (2)_page-0002](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/a7d2eb91-11ef-4448-81bd-b06a2d1647d5)
+![Practica 1_Mejora DRS (2)_page-0003](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/6485455c-6846-4700-a8ad-43a0793904ed)
+![Practica 1_Mejora DRS (2)_page-0004](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/e1de0e0f-95fa-4e6f-889d-eff1474c967e)
+![Practica 1_Mejora DRS (2)_page-0005](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/3fb2b552-6a4d-42e3-9404-9afb185de7f1)
+![Practica 1_Mejora DRS (2)_page-0006](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/fc229f32-8edc-468d-a9d3-3f7cfbcacaa4)
+![Practica 1_Mejora DRS (2)_page-0007](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/27882dc2-ca2b-4f97-ad7e-d75052c3ed7b)
+![Practica 1_Mejora DRS (2)_page-0008](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/2850d3cd-1c71-4c3f-b3cb-aa154cebea89)
+![Practica 1_Mejora DRS (2)_page-0009](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/ae571c05-d13d-47b7-99c8-1f7b023cfa08)
+![Practica 1_Mejora DRS (2)_page-0010](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/cbc40d1c-0c22-4961-8639-6e2fad0ea945)
+![Practica 1_Mejora DRS (2)_page-0011](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/074bb50e-8df4-4bbf-868d-94e55778f2fd)
+![Practica 1_Mejora DRS (2)_page-0012](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/4647c463-c7cf-423a-9893-62058fa8c52a)
+![Practica 1_Mejora DRS (2)_page-0013](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/6cbd2d6f-b5ea-4774-b4e0-c0adbd98ebb6)
+![Practica 1_Mejora DRS (2)_page-0014](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/fbdd2d67-06fd-4435-9e53-406ec58ab15b)
+![Practica 1_Mejora DRS (2)_page-0015](https://github.com/SistemasTecTlaxiaco/DestelloMovil3.0/assets/90294402/cc1096de-f227-4e29-b521-5d09d9007a54)
+w
